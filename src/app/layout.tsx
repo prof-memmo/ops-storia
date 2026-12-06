@@ -45,6 +45,7 @@ export default function RootLayout({
                 }
                 loadScript(sharedBase + 'hub-subscription-guard.js?v=20260910_ops_guard');
                 loadScript(sharedBase + 'legal-modal.js?v=20260910_ops_legal');
+                loadScript(sharedBase + 'hub-salute.js?v=20261206_salute');
 
                 // Anti-flicker guard for footer legal links
                 var observer = new MutationObserver(function() {
